@@ -1,16 +1,17 @@
-## Hi there 👋
+Hi, I'm Kanahiya Ahalawat
+Computer Science @ Delhi Technological University · Class of 2028
 
-<!--
-**flint-flc/flint-flc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I enjoy understanding how software works under the hood, from memory allocation and operating systems to backend infrastructure and distributed systems.
+Currently exploring
+- Systems programming and memory management
+- Backend engineering and API design
+- Operating system internals
+- Data structures and algorithms
+Technical interests
+C++ C Operating Systems Computer Networks Databases Algorithms
+Featured work
+Custom Memory Allocator
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+A C++ implementation exploring dynamic memory allocation, free-list management and memory fragmentation.
+Beyond programming
+Football, cricket, volleyball and movies.
